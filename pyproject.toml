@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finance-agent"
+version = "0.1.0"
+description = "Multi-agent CLI for US fund daily return reports"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "finance-agent" }
+]
+dependencies = [
+  "typer>=0.12.0",
+  "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+finance-agent = "finance_agent.__main__:main"
+
+[tool.setuptools]
+packages = ["finance_agent", "finance_agent.agents", "finance_agent.services", "finance_agent.integrations"]

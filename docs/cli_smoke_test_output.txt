@@ -1,0 +1,41 @@
+2026-04-10 11:49:21 | INFO | finance_agent | core health: available=True version=0.1.10
+2026-04-10 11:49:21 | INFO | finance_agent | cache hit for 2026-04-10, metadata={'trade_date': '2026-04-10', 'generated_at': '2026-04-10T03:48:37.215188+00:00', 'reason': 'cache_miss', 'record_count': 0, 'failure_count': 2, 'universe_snapshot': {'trade_date': '2026-04-10', 'active': ['SPY'], 'passive': ['QQQ'], 'version': '52c595b980fd', 'generated_at': '2026-04-10T03:48:37.180874'}, 'failures': [{'fund_id': 'SPY', 'fund_type': 'active', 'reason': 'network_error:[Errno 1] Operation not permitted'}, {'fund_id': 'QQQ', 'fund_type': 'passive', 'reason': 'network_error:[Errno 1] Operation not permitted'}]}
+[阶段] 解析用户意图
+[阶段] 检查 format_agent-core 兼容性
+[阶段] 命中缓存，读取本地数据
+[阶段] 生成文字报告
+[阶段] 发送邮件
+[日期] 2026-04-10
+[缓存命中] 是
+[邮件发送] 失败
+[警告] 数据存在 2 条失败记录
+[错误] 邮件发送失败，请检查日志并稍后重试
+[建议] 可重试命令: report 2026-04-10 --refresh
+
+====== 报告正文 ======
+美股基金日报 | 日期: 2026-04-10
+生成时间(UTC): 2026-04-10T03:49:21.555357
+数据抓取时间范围(UTC): 无
+缓存命中: 是
+
+一、主动基金摘要
+- 无可用数据
+
+二、被动基金摘要
+- 无可用数据
+
+三、全量 Top 涨幅
+- 无可用数据
+
+四、全量 Top 跌幅
+- 无可用数据
+
+五、数据完整性说明
+存在 2 个基金获取失败：
+- active:SPY -> network_error:[Errno 1] Operation not permitted
+- passive:QQQ -> network_error:[Errno 1] Operation not permitted
+
+六、说明
+免责声明：本报告仅供信息参考，不构成任何投资建议。
+=====================
+
