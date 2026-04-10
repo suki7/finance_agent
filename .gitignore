@@ -5,6 +5,11 @@ __pycache__/
 .venv/
 venv/
 .env
+.codex/
+.idea/
+openspec/.claude/
+openspec/.codex/
+openspec/.cursor/
 .pytest_cache/
 .mypy_cache/
 coverage.xml
